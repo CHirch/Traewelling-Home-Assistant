@@ -104,11 +104,11 @@ This automation reminds the user to check in if connecting to public transport w
         - trigger: template
             value_template: >-
             {{ states('sensor.phone_wi_fi_connection') in ['nordbahn-WiFi',
-            'WIFI@DB', 'Mobyklick', 'Regio-S-Bahn WLAN', 'WLAN@start', 'WIFIonICE',
+            'WIFI@DB', 'Mobyklick', 'Regio-S-Bahn WLAN', 'WIFIonICE',
             'metronom free WLAN', 'LieblingsWlan@erixxSH', 'UESTRA_free_WIFI'] }}
             for:
             hours: 0
-            minutes: 1
+            minutes: 2
             seconds: 0
         conditions:
         - condition: state
